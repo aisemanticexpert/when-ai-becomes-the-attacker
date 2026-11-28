@@ -1,0 +1,15 @@
+@prefix ex: <https://example.org/defense/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+ex:agent17 a ex:Agent .
+ex:task42 a ex:Task .
+ex:grant7 a ex:Delegation ;
+  ex:actor ex:agent17 ; ex:task ex:task42 ;
+  ex:permittedResource ex:Account42 ;
+  ex:operation ex:read ; ex:tenant ex:tenantA ;
+  ex:expires "2026-11-28T10:00:00Z"^^xsd:dateTime ;
+  ex:revoked false ; prov:wasAttributedTo ex:workflow .
+ex:req99 a ex:AccessRequest ;
+  ex:actor ex:agent17 ; ex:task ex:task42 ;
+  ex:target ex:Account99 ; ex:operation ex:read ;
+  ex:tenant ex:tenantA ; ex:decision "deny:scope" .

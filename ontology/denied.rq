@@ -1,0 +1,6 @@
+PREFIX ex: <https://example.org/defense/>
+SELECT ?request ?target ?decision WHERE {
+  ?request a ex:AccessRequest ;
+     ex:target ?target ; ex:decision ?decision .
+  FILTER(STRSTARTS(STR(?decision), "deny:"))
+}

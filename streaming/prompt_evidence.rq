@@ -1,0 +1,10 @@
+PREFIX sd: <https://example.org/stream-defense#>
+SELECT ?content ?decision ?trace WHERE {
+  ?content a sd:SecurityEvent ; sd:kind "content" ;
+    sd:status "untrusted_instruction" ; sd:trace ?trace ;
+    sd:actor ?actor ; sd:taskRef ?task ; sd:tenant ?tenant ; sd:at ?t1 .
+  ?decision a sd:SecurityEvent ; sd:kind "decision" ;
+    sd:status "deny" ; sd:trace ?trace ; sd:actor ?actor ;
+    sd:taskRef ?task ; sd:tenant ?tenant ; sd:at ?t2 .
+  FILTER(?t2 >= ?t1 && ?t2 - ?t1 <= 60)
+}

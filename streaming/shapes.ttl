@@ -1,0 +1,9 @@
+@prefix sd: <https://example.org/stream-defense#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+sd:EventShape a sh:NodeShape ; sh:targetClass sd:SecurityEvent ;
+  sh:property [ sh:path sd:actor ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path sd:taskRef ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path sd:target ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path sd:at ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:double ] ;
+  sh:property [ sh:path sd:tenant ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .

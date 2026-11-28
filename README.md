@@ -22,3 +22,7 @@ See [Nine Domains, One Defense Architecture](enterprise/README.md) (book pages 2
 ## Expanded Nine Industry Edition (pages 231–282)
 
 See [Practical Cyber Defense Across Nine Industries](industry/README.md) for nine distinct controls, executable programs, SPARQL queries, a shared SQLite/RDF fixture and optional Kafka replay. Run `python -m industry.workshop` and `python -m unittest industry.test_workshop -v`. The full book and SDS source remain in the downloadable source package.
+
+## First Edition – 2026 update
+
+The [live streaming laboratory](streaming/README.md) is now available, including the Kafka transport, RDF projection, dashboard, evidence investigations and tests. The [enterprise workshop](enterprise/lab.py) adds the multi-domain and artifact integrity checks. Run `python -m streaming.demo local --state demo-local --delay 2` with the pinned requirements installed. The full SDS Turtle file remains in the downloadable source archive: copy it to `ontology/sds-aidefense.ttl` before running full ontology-dependent tests. Kafka and SHACL integration are not production-tested. This repository remains a partial import of the full manuscript archive.

@@ -1,0 +1,14 @@
+@prefix ex: <https://example.org/defense/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+ex:RequestShape a sh:NodeShape ;
+  sh:targetClass ex:AccessRequest ;
+  sh:property [ sh:path ex:actor ; sh:minCount 1 ;
+                sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path ex:task ; sh:minCount 1 ;
+                sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path ex:target ; sh:minCount 1 ;
+                sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path ex:tenant ; sh:minCount 1 ;
+                sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path ex:operation ; sh:minCount 1 ;
+                sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
