@@ -1,0 +1,2 @@
+# Security and responsible use
+All scenarios use synthetic data, inert artifacts or loopback. Do not use this repository to assess systems without explicit authorization. Do not expose the demonstration gateway, broker or dashboard to the public network. Report issues privately to the repository maintainer using a channel approved by the owner. Never include real credentials or customer data in an issue. The exercises are not production controls and have not received independent security review.

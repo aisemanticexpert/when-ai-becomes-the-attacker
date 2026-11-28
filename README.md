@@ -1,7 +1,16 @@
 # When AI Becomes the Attacker
 
-Companion project for Rajesh Kumar Gupta, Solution Architect (2026–2027 Enterprise Defense Edition).
+**Rajesh Kumar Gupta — Solution Architect | 2026–2027 Enterprise Defense Edition**
 
-This private repository is being initialized with the book's educational defensive laboratories. The complete Enterprise Source ZIP contains the LaTeX manuscript, SDS ontology, streaming implementation, diagrams and tests. The initial repository import is not the entire archive.
+## Chapter laboratories (initial import)
 
-All exercises use synthetic data and isolated local demonstrations. They are not production security controls. Do not use them to access systems without authorization.
+The 40 Python chapter scripts are in [labs/](labs/). These are offline, educational defensive exercises, not production controls. Install Python 3.11+ and run:
+
+```sh
+python -m pip install -r requirements.txt
+python labs/ch01.py
+```
+
+The full test runner is `python run_labs.py`. Chapters 24 and 26 require the original SDS Turtle ontology at `ontology/sds-aidefense.ttl` (not yet uploaded). The full source archive also includes the Kafka implementation, enterprise workshop, diagrams, and LaTeX manuscript; these are not part of this initial import. Complete the import before running the full suite.
+
+All examples use synthetic data or loopback. See [SECURITY.md](SECURITY.md).

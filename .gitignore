@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+runtime/
+demo-*/
+.env
+*.aux
+*.log
+*.out
+*.toc
