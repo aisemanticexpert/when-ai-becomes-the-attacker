@@ -1,0 +1,10 @@
+PREFIX sd: <https://example.org/stream-defense#>
+SELECT DISTINCT ?denial ?net ?tenant ?agent ?task WHERE {
+  ?denial a sd:SecurityEvent ; sd:kind "decision" ;
+    sd:status "deny" ; sd:source "policy" ; sd:tenant ?tenant ;
+    sd:actor ?agent ; sd:taskRef ?task ; sd:at ?t1 .
+  ?net a sd:SecurityEvent ; sd:kind "network" ;
+    sd:status "blocked" ; sd:source "network-simulator" ;
+    sd:tenant ?tenant ; sd:actor ?agent ; sd:taskRef ?task ; sd:at ?t2 .
+  FILTER(ABS(?t1 - ?t2) <= ?window)
+}

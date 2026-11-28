@@ -1,0 +1,147 @@
+@prefix aidef: <https://ontology.semanticdataservices.com/aidefense#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+aidef:Agent a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Agent" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#Agent> ;
+    rdfs:subClassOf aidef:DefenseCore .
+
+aidef:Credential a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Credential" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#Credential> ;
+    rdfs:subClassOf aidef:DigitalInformationBearer .
+
+aidef:File a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "File" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#File> ;
+    rdfs:subClassOf aidef:Resource .
+
+aidef:Process a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Process" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#Process> ;
+    rdfs:subClassOf aidef:DigitalInformationBearer .
+
+aidef:AccessMediation a owl:Class,
+        owl:NamedIndividual,
+        aidef:AccessMediation ;
+    rdfs:label "Access Mediation" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#AccessMediation> ;
+    rdfs:subClassOf aidef:DefensiveTechnique ;
+    aidef:enables aidef:Isolate .
+
+aidef:AuthenticationEventThresholding a owl:Class,
+        owl:NamedIndividual,
+        aidef:AuthenticationEventThresholding ;
+    rdfs:label "Authentication Event Thresholding" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#AuthenticationEventThresholding> ;
+    rdfs:subClassOf aidef:UserBehaviorAnalysis ;
+    aidef:analyzes aidef:Authentication .
+
+aidef:AuthorizationEventThresholding a owl:Class,
+        owl:NamedIndividual,
+        aidef:AuthorizationEventThresholding ;
+    rdfs:label "Authorization Event Thresholding" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#AuthorizationEventThresholding> ;
+    rdfs:subClassOf aidef:UserBehaviorAnalysis ;
+    aidef:analyzes aidef:Authorization .
+
+aidef:NetworkTrafficAnalysis a owl:Class,
+        owl:NamedIndividual,
+        aidef:NetworkTrafficAnalysis ;
+    rdfs:label "Network Traffic Analysis" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkTrafficAnalysis> ;
+    rdfs:subClassOf aidef:DefensiveTechnique ;
+    aidef:enables aidef:Detect .
+
+aidef:OTProtocolMessage a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "OT Protocol Message" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#OTProtocolMessage> ;
+    rdfs:subClassOf aidef:DigitalMessage .
+
+aidef:OutboundNetworkTraffic a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Outbound Network Traffic" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundNetworkTraffic> ;
+    rdfs:subClassOf aidef:NetworkTraffic .
+
+aidef:OutboundTrafficFiltering a owl:Class,
+        owl:NamedIndividual,
+        aidef:OutboundTrafficFiltering ;
+    rdfs:label "Outbound Traffic Filtering" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundTrafficFiltering> ;
+    rdfs:subClassOf aidef:NetworkTrafficFiltering ;
+    aidef:filters aidef:OutboundNetworkTraffic .
+
+aidef:ProcessAnalysis a owl:Class,
+        owl:NamedIndividual,
+        aidef:ProcessAnalysis ;
+    rdfs:label "Process Analysis" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#ProcessAnalysis> ;
+    rdfs:subClassOf aidef:DefensiveTechnique ;
+    aidef:enables aidef:Detect .
+
+aidef:RemoteCommand a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Remote Command" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#RemoteCommand> ;
+    rdfs:subClassOf aidef:Command .
+
+aidef:ResourceAccessPatternAnalysis a owl:Class,
+        owl:NamedIndividual,
+        aidef:ResourceAccessPatternAnalysis ;
+    rdfs:label "Resource Access Pattern Analysis" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#ResourceAccessPatternAnalysis> ;
+    rdfs:subClassOf aidef:UserBehaviorAnalysis ;
+    aidef:analyzes aidef:Authentication,
+        aidef:Authorization .
+
+aidef:Authentication a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Authentication" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#Authentication> ;
+    rdfs:subClassOf aidef:DefensiveAction .
+
+aidef:Authorization a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Authorization" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#Authorization> ;
+    rdfs:subClassOf aidef:DefensiveAction .
+
+aidef:NetworkIsolation a owl:Class,
+        owl:NamedIndividual,
+        aidef:NetworkIsolation ;
+    rdfs:label "Network Isolation" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkIsolation> ;
+    rdfs:subClassOf aidef:DefensiveTechnique ;
+    aidef:enables aidef:Isolate .
+
+aidef:NetworkTraffic a owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Network Traffic" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkTraffic> ;
+    rdfs:subClassOf aidef:DigitalInformationBearer .
+
+aidef:NetworkTrafficFiltering a owl:Class,
+        owl:NamedIndividual,
+        aidef:NetworkTrafficFiltering ;
+    rdfs:label "Network Traffic Filtering" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkTrafficFiltering> ;
+    rdfs:subClassOf aidef:NetworkIsolation ;
+    aidef:filters aidef:NetworkTraffic,
+        aidef:OTProtocolMessage,
+        aidef:RemoteCommand .
+
+aidef:DefensiveTechnique a owl:Class,
+        owl:NamedIndividual,
+        aidef:DefensiveTechnique ;
+    rdfs:label "Defensive Technique" ;
+    dct:source <http://d3fend.mitre.org/ontologies/d3fend.owl#DefensiveTechnique> ;
+    rdfs:subClassOf aidef:CyberTechnique .
+

@@ -1,0 +1,23 @@
+@prefix sd: <https://example.org/stream-defense#> .
+@prefix aidef: <https://ontology.semanticdataservices.com/aidefense#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/stream-defense> a owl:Ontology ;
+  owl:versionInfo "0.1-lab" ;
+  rdfs:comment "Local example extension; no permission is granted by these triples." .
+sd:SecurityEvent a owl:Class .
+sd:BusinessTask a owl:Class .
+sd:ProtectedAsset a owl:Class .
+sd:actor a owl:ObjectProperty ; rdfs:domain sd:SecurityEvent ; rdfs:range aidef:Agent .
+sd:taskRef a owl:ObjectProperty ; rdfs:domain sd:SecurityEvent ; rdfs:range sd:BusinessTask .
+sd:target a owl:ObjectProperty ; rdfs:domain sd:SecurityEvent ; rdfs:range sd:ProtectedAsset .
+# Technique is a vocabulary reference, not an asserted control deployment.
+sd:controlTechnique a owl:AnnotationProperty .
+sd:at a owl:DatatypeProperty ; rdfs:range xsd:double .
+sd:status a owl:DatatypeProperty ; rdfs:range xsd:string .
+sd:trace a owl:DatatypeProperty ; rdfs:range xsd:string .
+sd:tenant a owl:DatatypeProperty ; rdfs:range xsd:string .
+sd:kind a owl:DatatypeProperty ; rdfs:range xsd:string .
+sd:source a owl:DatatypeProperty ; rdfs:range xsd:string .
