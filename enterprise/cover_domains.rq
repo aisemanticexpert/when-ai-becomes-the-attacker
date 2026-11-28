@@ -1,0 +1,6 @@
+PREFIX e: <https://example.org/cover-defense/>
+SELECT ?domain ?event ?resource ?operation WHERE {
+  ?event e:domain ?domain ; e:requestedResource ?resource ;
+         e:operation ?operation ; e:decision "deny" ;
+         e:outcome "not_dispatched" .
+} ORDER BY ?domain

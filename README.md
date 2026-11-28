@@ -14,3 +14,7 @@ python labs/ch01.py
 The full test runner is `python run_labs.py`. Chapters 24 and 26 require the original SDS Turtle ontology at `ontology/sds-aidefense.ttl` (not yet uploaded). The full source archive also includes the Kafka implementation, enterprise workshop, diagrams, and LaTeX manuscript; these are not part of this initial import. Complete the import before running the full suite.
 
 All examples use synthetic data or loopback. See [SECURITY.md](SECURITY.md).
+
+## Nine cover-domain examples (Final Cover Edition)
+
+See [Nine Domains, One Defense Architecture](enterprise/README.md) (book pages 227–230) for the banking, finance, policy, aviation, SAP/ERP, SaaS, cloud, AI agent and nuclear training-document examples. Run `python -m enterprise.cover_domains` and `python -m unittest enterprise.test_cover_domains -v`. The standalone SPARQL query and per-domain evidence inspector are in the same folder. The complete Kafka and ontology source import remains separate.
