@@ -1,0 +1,5 @@
+PREFIX e: <https://example.org/industry-defense/>
+SELECT ?domain ?reason ?control WHERE {
+  ?event a e:Observation ; e:domain ?domain ; e:reason ?reason ;
+         e:decision "deny" ; e:outcome "not_dispatched" ; e:control ?control .
+} ORDER BY ?domain

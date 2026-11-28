@@ -1,0 +1,5 @@
+PREFIX e: <https://example.org/industry-defense/>
+SELECT ?event ?reason ?outcome WHERE {
+  ?event e:domain "finance" ; e:reason ?reason ;
+         e:outcome ?outcome .
+} ORDER BY ?event

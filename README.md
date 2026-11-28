@@ -18,3 +18,7 @@ All examples use synthetic data or loopback. See [SECURITY.md](SECURITY.md).
 ## Nine cover-domain examples (Final Cover Edition)
 
 See [Nine Domains, One Defense Architecture](enterprise/README.md) (book pages 227–230) for the banking, finance, policy, aviation, SAP/ERP, SaaS, cloud, AI agent and nuclear training-document examples. Run `python -m enterprise.cover_domains` and `python -m unittest enterprise.test_cover_domains -v`. The standalone SPARQL query and per-domain evidence inspector are in the same folder. The complete Kafka and ontology source import remains separate.
+
+## Expanded Nine Industry Edition (pages 231–282)
+
+See [Practical Cyber Defense Across Nine Industries](industry/README.md) for nine distinct controls, executable programs, SPARQL queries, a shared SQLite/RDF fixture and optional Kafka replay. Run `python -m industry.workshop` and `python -m unittest industry.test_workshop -v`. The full book and SDS source remain in the downloadable source package.

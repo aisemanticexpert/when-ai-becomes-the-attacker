@@ -1,0 +1,1 @@
+"""Offline industry-defense workshops."""
